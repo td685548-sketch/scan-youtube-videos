@@ -1043,7 +1043,9 @@
   "JzjLyr9wb8I",
   "TldgXOZVKW0",
   "dZ-Uj4bZBsY",
-  "sHkf7veUb9U"
+  "sHkf7veUb9U",
+  "JH_5BoTFeps",
+  "bGGSOS7emXg"
  ],
  "videos": [
   {
@@ -12096,8 +12098,61 @@
    "style": "Explainer",
    "concepts": [],
    "scannedAt": "2026-11-28T02:44:38.647Z"
+  },
+  {
+   "id": "JH_5BoTFeps",
+   "title": "The New Coding Roadmap for Beginners (AI Changed Everything)",
+   "description": "Join my FREE live AI Agent Launch Masterclass (Dec 1 + 2, 7 PM ET): https://www.aiagentbuilders.co/aalm112?utm_source=youtube&utm_medium=video_description&utm_content=coding_roadmap Learning to code has completely changed. When I started, you'd spend months memorizing syntax, grinding algorithm puzz",
+   "tags": [
+    "tech with tim",
+    "learn to code",
+    "coding roadmap",
+    "how to learn to code",
+    "learn to code 2026",
+    "coding for beginners",
+    "programming roadmap",
+    "beginner coding roadmap",
+    "how I would learn to code",
+    "learn programming"
+   ],
+   "publishedAt": "2026-11-28T13:00:32Z",
+   "durationSeconds": 1057,
+   "isShort": false,
+   "viewCount": 24561,
+   "likeCount": 343,
+   "url": "https://www.youtube.com/watch?v=JH_5BoTFeps",
+   "topic": "Learning AI & Career",
+   "related": [
+    "AI Coding & App Building"
+   ],
+   "style": "Roadmap / Learning guide",
+   "concepts": [
+    "Agents"
+   ],
+   "scannedAt": "2026-11-29T02:44:43.967Z"
+  },
+  {
+   "id": "bGGSOS7emXg",
+   "title": "Software Is Becoming Open Source",
+   "description": "🚀 Join the AI Agent Builders community: https://www.skool.com/ai-agent-builders-pro/about Is guarding your source code still worth it? Maybe not. If AI can reverse-engineer and rebuild almost any application, even desktop apps that used to be hard to crack, then the value of software stops being th",
+   "tags": [
+    "tech with tim"
+   ],
+   "publishedAt": "2026-11-28T12:00:18Z",
+   "durationSeconds": 53,
+   "isShort": true,
+   "viewCount": 2414,
+   "likeCount": 78,
+   "url": "https://www.youtube.com/shorts/bGGSOS7emXg",
+   "topic": "AI Coding & App Building",
+   "related": [
+    "AI News & Models"
+   ],
+   "style": "Warning / Opinion",
+   "concepts": [],
+   "scannedAt": "2026-11-29T02:44:43.967Z"
   }
  ],
- "lastScanAt": "2026-11-28T02:44:38.647Z",
- "lastPublishedAt": "2026-11-27T23:08:19Z"
+ "lastScanAt": "2026-11-29T02:44:43.967Z",
+ "lastPublishedAt": "2026-11-28T13:00:32Z"
 }
