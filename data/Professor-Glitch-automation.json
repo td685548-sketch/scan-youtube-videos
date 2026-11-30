@@ -618,7 +618,8 @@
   "wQEWlDkS6yg",
   "vnDwNGD9fVc",
   "1YM_hFRSMu8",
-  "q-JzvfUuOEY"
+  "q-JzvfUuOEY",
+  "w1GCfMezjpA"
  ],
  "videos": [
   {
@@ -12226,8 +12227,30 @@
    "style": "Explainer",
    "concepts": [],
    "scannedAt": "2026-11-27T02:44:32.297Z"
+  },
+  {
+   "id": "w1GCfMezjpA",
+   "title": "The 80/20 rule for learning AI automation as a beginner",
+   "description": "The 80/20 rule for learning AI and automation. 20% of the knowledge gives you 80% of the results. Most beginners spend their energy on the 80% that barely matters. Tools, buttons, settings, ten-hour rabbit holes. Then they hear n8n, RAG, agents, APIs and embeddings all at once, panic and quit. The 2",
+   "tags": [],
+   "publishedAt": "2026-11-29T19:00:26Z",
+   "durationSeconds": 140,
+   "isShort": true,
+   "viewCount": 21,
+   "likeCount": 2,
+   "url": "https://www.youtube.com/shorts/w1GCfMezjpA",
+   "topic": "Learning AI & Career",
+   "related": [
+    "Automation & Workflows"
+   ],
+   "style": "Roadmap / Learning guide",
+   "concepts": [
+    "Automation",
+    "Agents"
+   ],
+   "scannedAt": "2026-11-30T02:44:24.344Z"
   }
  ],
- "lastScanAt": "2026-11-29T02:44:43.967Z",
- "lastPublishedAt": "2026-11-26T19:00:44Z"
+ "lastScanAt": "2026-11-30T02:44:24.344Z",
+ "lastPublishedAt": "2026-11-29T19:00:26Z"
 }

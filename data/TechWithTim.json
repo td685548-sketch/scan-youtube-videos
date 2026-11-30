@@ -1045,7 +1045,9 @@
   "dZ-Uj4bZBsY",
   "sHkf7veUb9U",
   "JH_5BoTFeps",
-  "bGGSOS7emXg"
+  "bGGSOS7emXg",
+  "8IpYsnXQ7oQ",
+  "ax1bhXoODpI"
  ],
  "videos": [
   {
@@ -12151,8 +12153,55 @@
    "style": "Warning / Opinion",
    "concepts": [],
    "scannedAt": "2026-11-29T02:44:43.967Z"
+  },
+  {
+   "id": "8IpYsnXQ7oQ",
+   "title": "Claude Can Make Real Video Games Now",
+   "description": "Black Friday: up to 75% off Higgsfield, limited time: https://higgsfield.ai/s/mcp-techwithtim-yasIeB I gave Claude the Higgsfield MCP, and it built two playable games, a movie effects reel and a 3D ship render on GPUs it rented itself. In this video I show you all of it, including Spirebreak, a card",
+   "tags": [
+    "tech with tim"
+   ],
+   "publishedAt": "2026-11-29T13:00:36Z",
+   "durationSeconds": 752,
+   "isShort": false,
+   "viewCount": 15626,
+   "likeCount": 119,
+   "url": "https://www.youtube.com/watch?v=8IpYsnXQ7oQ",
+   "topic": "MCP, APIs & Integrations",
+   "related": [
+    "AI Coding & App Building"
+   ],
+   "style": "Case study / Build-along",
+   "concepts": [
+    "Agents"
+   ],
+   "scannedAt": "2026-11-30T02:44:24.344Z"
+  },
+  {
+   "id": "ax1bhXoODpI",
+   "title": "Masterclass Started From Zero",
+   "description": "🔥 What if you could build your own AI Super Employee? We're exploring how AI agents can work for you in our 2-Day Live Masterclass on December 1–2. 🚀Curious about AI agents? Find out more here: https://dub.sh/tim/masterclass #techwithtim #ai #aiautomation",
+   "tags": [
+    "tech with tim"
+   ],
+   "publishedAt": "2026-11-29T12:00:21Z",
+   "durationSeconds": 57,
+   "isShort": true,
+   "viewCount": 1732,
+   "likeCount": 63,
+   "url": "https://www.youtube.com/shorts/ax1bhXoODpI",
+   "topic": "Learning AI & Career",
+   "related": [
+    "AI Agents & Digital Workers"
+   ],
+   "style": "General / Commentary",
+   "concepts": [
+    "Agents",
+    "Digital Workers"
+   ],
+   "scannedAt": "2026-11-30T02:44:24.344Z"
   }
  ],
- "lastScanAt": "2026-11-29T02:44:43.967Z",
- "lastPublishedAt": "2026-11-28T13:00:32Z"
+ "lastScanAt": "2026-11-30T02:44:24.344Z",
+ "lastPublishedAt": "2026-11-29T13:00:36Z"
 }

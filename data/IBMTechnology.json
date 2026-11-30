@@ -722,7 +722,8 @@
   "OX9-zSfT4xI",
   "51rbs_HA3m4",
   "_iTbNy5aOR0",
-  "8zo0sFIhTPI"
+  "8zo0sFIhTPI",
+  "iR4Cy-RURbo"
  ],
  "videos": [
   {
@@ -13497,8 +13498,31 @@
    "style": "News / Breakdown",
    "concepts": [],
    "scannedAt": "2026-11-28T02:44:38.647Z"
+  },
+  {
+   "id": "iR4Cy-RURbo",
+   "title": "Why AI Agents Need Sandboxes for Security & Access Control",
+   "description": "Learn more about AI Agent Security here → https://ibm.biz/~JDbockFpM Giving AI agents more access also creates more risk. Legare Kerrison explains how sandboxes protect AI agents with default-deny policies, secret isolation, and access controls. Learn how sandboxing limits prompt injection and prote",
+   "tags": [
+    "IBM"
+   ],
+   "publishedAt": "2026-11-29T12:00:11Z",
+   "durationSeconds": 379,
+   "isShort": false,
+   "viewCount": 24796,
+   "likeCount": 426,
+   "url": "https://www.youtube.com/watch?v=iR4Cy-RURbo",
+   "topic": "AI Risks & Safety",
+   "related": [
+    "AI Agents & Digital Workers"
+   ],
+   "style": "Explainer",
+   "concepts": [
+    "Agents"
+   ],
+   "scannedAt": "2026-11-30T02:44:24.344Z"
   }
  ],
- "lastScanAt": "2026-11-29T02:44:43.967Z",
- "lastPublishedAt": "2026-11-27T11:00:32Z"
+ "lastScanAt": "2026-11-30T02:44:24.344Z",
+ "lastPublishedAt": "2026-11-29T12:00:11Z"
 }
