@@ -174,7 +174,8 @@
   "rMaMe32qQkA",
   "jP9yjEDlc4k",
   "Jatwf_XOncE",
-  "sPGzM3ktJVE"
+  "sPGzM3ktJVE",
+  "Me_NU5PI8Vk"
  ],
  "videos": [
   {
@@ -2483,8 +2484,32 @@
    "style": "Listicle",
    "concepts": [],
    "scannedAt": "2026-11-28T02:44:38.647Z"
+  },
+  {
+   "id": "Me_NU5PI8Vk",
+   "title": "The biggest launch in gaming history has one major flaw...",
+   "description": "Run GitHub Actions 2x faster and build with Codesmith for free: https://www.blacksmith.sh/ GTA VI launched as a console exclusive, so a 15-year-old prompted Claude to get a leaked build running on PC. But does it actually work? Let's dive in. Want more Fireship? 🗞️ Newsletter: https://bytes.dev 🧠 ",
+   "tags": [
+    "webdev",
+    "app development",
+    "lesson",
+    "tutorial"
+   ],
+   "publishedAt": "2026-11-30T20:34:51Z",
+   "durationSeconds": 368,
+   "isShort": false,
+   "viewCount": 506144,
+   "likeCount": 10335,
+   "url": "https://www.youtube.com/watch?v=Me_NU5PI8Vk",
+   "topic": "AI Coding & App Building",
+   "related": [
+    "AI News & Models"
+   ],
+   "style": "News / Breakdown",
+   "concepts": [],
+   "scannedAt": "2026-12-01T02:44:32.050Z"
   }
  ],
- "lastScanAt": "2026-11-30T02:44:24.344Z",
- "lastPublishedAt": "2026-11-27T16:08:25Z"
+ "lastScanAt": "2026-12-01T02:44:32.050Z",
+ "lastPublishedAt": "2026-11-30T20:34:51Z"
 }

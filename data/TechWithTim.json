@@ -1047,7 +1047,9 @@
   "JH_5BoTFeps",
   "bGGSOS7emXg",
   "8IpYsnXQ7oQ",
-  "ax1bhXoODpI"
+  "ax1bhXoODpI",
+  "6B0rdCDR7E8",
+  "qbDXa-lk42U"
  ],
  "videos": [
   {
@@ -12200,8 +12202,59 @@
     "Digital Workers"
    ],
    "scannedAt": "2026-11-30T02:44:24.344Z"
+  },
+  {
+   "id": "6B0rdCDR7E8",
+   "title": "Ollama Isn't the Fastest Way to Run Local AI Anymore",
+   "description": "Try Stagehand free, the open source browser tool for AI agents: https://browserbase.run/yt-twt2 In this video I show you how to run a 125 billion parameter model on one RTX 4090 at over 130 tokens per second, using a free tool called Strata. I explain why a model this size normally won't fit, how St",
+   "tags": [
+    "tech with tim",
+    "strata",
+    "strata local ai",
+    "ollama",
+    "ollama alternative",
+    "local ai",
+    "local llm",
+    "run llm locally",
+    "qwen3.8",
+    "qwen3.8 flash next"
+   ],
+   "publishedAt": "2026-11-30T13:00:34Z",
+   "durationSeconds": 1238,
+   "isShort": false,
+   "viewCount": 55867,
+   "likeCount": 762,
+   "url": "https://www.youtube.com/watch?v=6B0rdCDR7E8",
+   "topic": "AI News & Models",
+   "related": [
+    "AI Coding & App Building"
+   ],
+   "style": "Step-by-step tutorial",
+   "concepts": [],
+   "scannedAt": "2026-12-01T02:44:32.050Z"
+  },
+  {
+   "id": "qbDXa-lk42U",
+   "title": "Code Isn’t Valuable Anymore",
+   "description": "🚀 Join the AI Agent Builders community: https://www.skool.com/ai-agent-builders-pro/about Is writing code still the valuable part of software? Code used to be sacred, you'd guard your modules so nobody could rebuild your complex app. Now an AI tool can rebuild almost anything in minutes, even decom",
+   "tags": [
+    "tech with tim"
+   ],
+   "publishedAt": "2026-11-30T12:00:27Z",
+   "durationSeconds": 60,
+   "isShort": true,
+   "viewCount": 4991,
+   "likeCount": 157,
+   "url": "https://www.youtube.com/shorts/qbDXa-lk42U",
+   "topic": "AI Coding & App Building",
+   "related": [
+    "Business & Making Money"
+   ],
+   "style": "Warning / Opinion",
+   "concepts": [],
+   "scannedAt": "2026-12-01T02:44:32.050Z"
   }
  ],
- "lastScanAt": "2026-11-30T02:44:24.344Z",
- "lastPublishedAt": "2026-11-29T13:00:36Z"
+ "lastScanAt": "2026-12-01T02:44:32.050Z",
+ "lastPublishedAt": "2026-11-30T13:00:34Z"
 }
