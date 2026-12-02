@@ -620,7 +620,9 @@
   "1YM_hFRSMu8",
   "q-JzvfUuOEY",
   "w1GCfMezjpA",
-  "6R91AFHNtmk"
+  "6R91AFHNtmk",
+  "Z2Uvw0l_wVA",
+  "8WdtAT2WrIE"
  ],
  "videos": [
   {
@@ -12269,8 +12271,48 @@
    "style": "Step-by-step tutorial",
    "concepts": [],
    "scannedAt": "2026-12-01T02:44:32.050Z"
+  },
+  {
+   "id": "Z2Uvw0l_wVA",
+   "title": "How to stop AI from hallucinating by fixing what you put in front of it",
+   "description": "How to stop AI from hallucinating. A model hallucinates when it recognizes the shape of your question but doesn't have your facts. Two things go wrong. 1. The fact was never there. Ask your refund window and it guesses 30 days when yours is 14. Paste the actual policy, and only the paragraph that ma",
+   "tags": [],
+   "publishedAt": "2026-12-01T19:00:44Z",
+   "durationSeconds": 151,
+   "isShort": true,
+   "viewCount": 132,
+   "likeCount": 3,
+   "url": "https://www.youtube.com/shorts/Z2Uvw0l_wVA",
+   "topic": "RAG, Memory & Knowledge",
+   "related": [
+    "Learning AI & Career"
+   ],
+   "style": "Explainer",
+   "concepts": [],
+   "scannedAt": "2026-12-02T02:44:37.442Z"
+  },
+  {
+   "id": "8WdtAT2WrIE",
+   "title": "Why most first AI projects fail in the first month (and how to build one that lasts)",
+   "description": "Why most first AI projects fail, and how to build AI automation for a small business that lasts. MIT looked at hundreds of company AI projects last year, and 95 percent made no measurable difference to the bottom line. This isn't only a beginner problem. Meet Maya, who runs a small online candle sho",
+   "tags": [],
+   "publishedAt": "2026-12-01T15:01:09Z",
+   "durationSeconds": 165,
+   "isShort": true,
+   "viewCount": 205,
+   "likeCount": 5,
+   "url": "https://www.youtube.com/shorts/8WdtAT2WrIE",
+   "topic": "Automation & Workflows",
+   "related": [
+    "Business & Making Money"
+   ],
+   "style": "Case study / Build-along",
+   "concepts": [
+    "Automation"
+   ],
+   "scannedAt": "2026-12-02T02:44:37.442Z"
   }
  ],
- "lastScanAt": "2026-12-01T02:44:32.050Z",
- "lastPublishedAt": "2026-11-30T19:00:41Z"
+ "lastScanAt": "2026-12-02T02:44:37.442Z",
+ "lastPublishedAt": "2026-12-01T19:00:44Z"
 }

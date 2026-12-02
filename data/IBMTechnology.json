@@ -725,7 +725,8 @@
   "8zo0sFIhTPI",
   "iR4Cy-RURbo",
   "sJf0dOU2JJs",
-  "A4mVHSblhXM"
+  "A4mVHSblhXM",
+  "j04HOCQgRrA"
  ],
  "videos": [
   {
@@ -13547,8 +13548,29 @@
     "Agents"
    ],
    "scannedAt": "2026-12-01T02:44:32.050Z"
+  },
+  {
+   "id": "j04HOCQgRrA",
+   "title": "Can You Prove What Data Your AI Is Using?",
+   "description": "Learn more about Data Provenance here → https://ibm.biz/~Jlgfw7KU1 Your AI cited a source, but was it real? Martin Keen explains how pretraining, fine-tuning, RAG, prompts, and tools supply data to AI models. Learn how visibility, lineage, residency, and evidence improve AI traceability and trust. 0",
+   "tags": [
+    "IBM"
+   ],
+   "publishedAt": "2026-12-01T12:00:16Z",
+   "durationSeconds": 636,
+   "isShort": false,
+   "viewCount": 24575,
+   "likeCount": 304,
+   "url": "https://www.youtube.com/watch?v=j04HOCQgRrA",
+   "topic": "AI Risks & Safety",
+   "related": [
+    "RAG, Memory & Knowledge"
+   ],
+   "style": "Explainer",
+   "concepts": [],
+   "scannedAt": "2026-12-02T02:44:37.442Z"
   }
  ],
- "lastScanAt": "2026-12-01T02:44:32.050Z",
- "lastPublishedAt": "2026-11-30T17:00:11Z"
+ "lastScanAt": "2026-12-02T02:44:37.442Z",
+ "lastPublishedAt": "2026-12-01T12:00:16Z"
 }
