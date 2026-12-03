@@ -175,7 +175,8 @@
   "jP9yjEDlc4k",
   "Jatwf_XOncE",
   "sPGzM3ktJVE",
-  "Me_NU5PI8Vk"
+  "Me_NU5PI8Vk",
+  "_uakNjlJ718"
  ],
  "videos": [
   {
@@ -2508,8 +2509,32 @@
    "style": "News / Breakdown",
    "concepts": [],
    "scannedAt": "2026-12-01T02:44:32.050Z"
+  },
+  {
+   "id": "_uakNjlJ718",
+   "title": "Did AI just crack the 49 year old math that secures the internet?",
+   "description": "See how much your codebases and other assets could be worth here: https://datavendor.ai/?utm_source=youtube&utm_medium=paid_video&utm_campaign=fireship_sponsorship&utm_content=video_description The internet spent last weekend convinced Anthropic had secretly cracked RSA. Let's dive in. Want more Fir",
+   "tags": [
+    "webdev",
+    "app development",
+    "lesson",
+    "tutorial"
+   ],
+   "publishedAt": "2026-12-02T19:53:19Z",
+   "durationSeconds": 317,
+   "isShort": false,
+   "viewCount": 625733,
+   "likeCount": 10518,
+   "url": "https://www.youtube.com/watch?v=_uakNjlJ718",
+   "topic": "AI News & Models",
+   "related": [
+    "AI Risks & Safety"
+   ],
+   "style": "News / Breakdown",
+   "concepts": [],
+   "scannedAt": "2026-12-03T02:44:41.608Z"
   }
  ],
- "lastScanAt": "2026-12-02T02:44:37.442Z",
- "lastPublishedAt": "2026-11-30T20:34:51Z"
+ "lastScanAt": "2026-12-03T02:44:41.608Z",
+ "lastPublishedAt": "2026-12-02T19:53:19Z"
 }

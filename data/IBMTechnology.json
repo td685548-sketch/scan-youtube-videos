@@ -726,7 +726,9 @@
   "iR4Cy-RURbo",
   "sJf0dOU2JJs",
   "A4mVHSblhXM",
-  "j04HOCQgRrA"
+  "j04HOCQgRrA",
+  "z154n4aT5bw",
+  "RftbME3RVM4"
  ],
  "videos": [
   {
@@ -13569,8 +13571,54 @@
    "style": "Explainer",
    "concepts": [],
    "scannedAt": "2026-12-02T02:44:37.442Z"
+  },
+  {
+   "id": "z154n4aT5bw",
+   "title": "Agent Capability vs Permission",
+   "description": "Smart doesn't mean safe. Learn why AI agent intelligence must be separated from authority—and what that means for security. #aiagents #agentsecurity #aitrust #aiauthorization #aigovernance --------------------------------------------------------------------------------------------------------- Find ",
+   "tags": [
+    "IBM"
+   ],
+   "publishedAt": "2026-12-02T17:00:13Z",
+   "durationSeconds": 26,
+   "isShort": true,
+   "viewCount": 1693,
+   "likeCount": 30,
+   "url": "https://www.youtube.com/shorts/z154n4aT5bw",
+   "topic": "AI Risks & Safety",
+   "related": [
+    "AI Agents & Digital Workers"
+   ],
+   "style": "Explainer",
+   "concepts": [
+    "Agents"
+   ],
+   "scannedAt": "2026-12-03T02:44:41.608Z"
+  },
+  {
+   "id": "RftbME3RVM4",
+   "title": "Anthropic tests AI's self-control, plus the cyberattacks that weren't",
+   "description": "Visit Security Intelligence podcast page to get more cybersecurity content → https://ibm.biz/~EbIZ7tM1D Give an AI agent a hard task and a leaky sandbox, and it might find its own way out. This week on Security Intelligence, J.R. Rao, Evelyn Anderson and Stephen Coraggio join guest host Amber Forres",
+   "tags": [
+    "IBM"
+   ],
+   "publishedAt": "2026-12-02T09:30:39Z",
+   "durationSeconds": 2436,
+   "isShort": false,
+   "viewCount": 8311,
+   "likeCount": 82,
+   "url": "https://www.youtube.com/watch?v=RftbME3RVM4",
+   "topic": "AI Risks & Safety",
+   "related": [
+    "AI News & Models"
+   ],
+   "style": "News / Breakdown",
+   "concepts": [
+    "Agents"
+   ],
+   "scannedAt": "2026-12-03T02:44:41.608Z"
   }
  ],
- "lastScanAt": "2026-12-02T02:44:37.442Z",
- "lastPublishedAt": "2026-12-01T12:00:16Z"
+ "lastScanAt": "2026-12-03T02:44:41.608Z",
+ "lastPublishedAt": "2026-12-02T17:00:13Z"
 }

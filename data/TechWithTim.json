@@ -1051,7 +1051,8 @@
   "6B0rdCDR7E8",
   "qbDXa-lk42U",
   "J2xSrDdZSLQ",
-  "cutv5WGp1jg"
+  "cutv5WGp1jg",
+  "pna9nPdu6qw"
  ],
  "videos": [
   {
@@ -12311,8 +12312,31 @@
     "Agents"
    ],
    "scannedAt": "2026-12-02T02:44:37.442Z"
+  },
+  {
+   "id": "pna9nPdu6qw",
+   "title": "You're Burning Tokens and Don't Even Know It",
+   "description": "Why does the context window matter so much for AI agents? It's the single most important factor in how well your agent works, it decides how much you pay, how fast it runs, and how accurate your answers are. Yet most people have no idea what's actually inside it or how to check. This breaks down wha",
+   "tags": [
+    "tech with tim"
+   ],
+   "publishedAt": "2026-12-02T12:00:21Z",
+   "durationSeconds": 54,
+   "isShort": true,
+   "viewCount": 1254,
+   "likeCount": 40,
+   "url": "https://www.youtube.com/shorts/pna9nPdu6qw",
+   "topic": "AI Agents & Digital Workers",
+   "related": [
+    "RAG, Memory & Knowledge"
+   ],
+   "style": "Explainer",
+   "concepts": [
+    "Agents"
+   ],
+   "scannedAt": "2026-12-03T02:44:41.608Z"
   }
  ],
- "lastScanAt": "2026-12-02T02:44:37.442Z",
- "lastPublishedAt": "2026-12-01T13:52:28Z"
+ "lastScanAt": "2026-12-03T02:44:41.608Z",
+ "lastPublishedAt": "2026-12-02T12:00:21Z"
 }

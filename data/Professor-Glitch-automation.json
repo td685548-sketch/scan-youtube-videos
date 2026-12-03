@@ -622,7 +622,8 @@
   "w1GCfMezjpA",
   "6R91AFHNtmk",
   "Z2Uvw0l_wVA",
-  "8WdtAT2WrIE"
+  "8WdtAT2WrIE",
+  "_V_8W_-eeJg"
  ],
  "videos": [
   {
@@ -12311,8 +12312,29 @@
     "Automation"
    ],
    "scannedAt": "2026-12-02T02:44:37.442Z"
+  },
+  {
+   "id": "_V_8W_-eeJg",
+   "title": "How to stop copy-pasting into ChatGPT and let automation feed AI its context",
+   "description": "Why good prompting alone won't automate your work with AI, and what to build instead. Paste an email into ChatGPT, copy the reply, send it. You're still doing every step, with AI in the middle. A prompt is you supplying context by hand. Once you see that, the question changes from how to write a bet",
+   "tags": [],
+   "publishedAt": "2026-12-02T19:00:41Z",
+   "durationSeconds": 133,
+   "isShort": true,
+   "viewCount": 26,
+   "likeCount": 1,
+   "url": "https://www.youtube.com/shorts/_V_8W_-eeJg",
+   "topic": "Automation & Workflows",
+   "related": [
+    "RAG, Memory & Knowledge"
+   ],
+   "style": "Explainer",
+   "concepts": [
+    "Automation"
+   ],
+   "scannedAt": "2026-12-03T02:44:41.608Z"
   }
  ],
- "lastScanAt": "2026-12-02T02:44:37.442Z",
- "lastPublishedAt": "2026-12-01T19:00:44Z"
+ "lastScanAt": "2026-12-03T02:44:41.608Z",
+ "lastPublishedAt": "2026-12-02T19:00:41Z"
 }

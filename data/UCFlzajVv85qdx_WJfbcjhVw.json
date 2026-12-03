@@ -318,7 +318,8 @@
   "JG23n3nXaQw",
   "VxeBX9qZL48",
   "YQlziLFhVaI",
-  "n9FXFyo-rbo"
+  "n9FXFyo-rbo",
+  "3oPIWgAOX9I"
  ],
  "videos": [
   {
@@ -9167,8 +9168,40 @@
     "Agents"
    ],
    "scannedAt": "2026-11-30T02:44:24.344Z"
+  },
+  {
+   "id": "3oPIWgAOX9I",
+   "title": "Give Me 30 Minutes and I’ll Build You a Second Brain With Claude",
+   "description": "On December 23rd, I’m closing applications for my 1:1 mentorship to start & scale your AI agency to $10k/mo. Apply before then to save your spot: https://go.jmsolutionss.digital/638e7f23 The fastest way to go from beginner → AI Automator: https://go.jmsolutionss.digital/41bcc224 In this video, I wal",
+   "tags": [
+    "how to build a second brain",
+    "claude ai",
+    "claude code tutorial",
+    "ai productivity tools",
+    "claude code second brain",
+    "claude code setup",
+    "second brain",
+    "claude code for business",
+    "how to use claude code",
+    "claude code skills"
+   ],
+   "publishedAt": "2026-12-02T12:14:24Z",
+   "durationSeconds": 1866,
+   "isShort": false,
+   "viewCount": 2840,
+   "likeCount": 56,
+   "url": "https://www.youtube.com/watch?v=3oPIWgAOX9I",
+   "topic": "AI Coding & App Building",
+   "related": [
+    "RAG, Memory & Knowledge"
+   ],
+   "style": "Step-by-step tutorial",
+   "concepts": [
+    "Agents"
+   ],
+   "scannedAt": "2026-12-03T02:44:41.608Z"
   }
  ],
- "lastScanAt": "2026-12-02T02:44:37.442Z",
- "lastPublishedAt": "2026-11-29T13:55:52Z"
+ "lastScanAt": "2026-12-03T02:44:41.608Z",
+ "lastPublishedAt": "2026-12-02T12:14:24Z"
 }
