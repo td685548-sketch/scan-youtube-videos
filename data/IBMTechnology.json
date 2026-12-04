@@ -728,7 +728,8 @@
   "A4mVHSblhXM",
   "j04HOCQgRrA",
   "z154n4aT5bw",
-  "RftbME3RVM4"
+  "RftbME3RVM4",
+  "q90cWKfItQU"
  ],
  "videos": [
   {
@@ -13617,8 +13618,27 @@
     "Agents"
    ],
    "scannedAt": "2026-12-03T02:44:41.608Z"
+  },
+  {
+   "id": "q90cWKfItQU",
+   "title": "7 AI Skills You Actually Need",
+   "description": "Learn more about Artificial Intelligence (AI) here → https://ibm.biz/~k5udQ6lJ3 You don't need to master every new AI tool. Bri Kopecki breaks down seven durable AI skills, from literacy and verification to synthesis and judgment. Learn how to work with AI effectively while knowing when human decisi",
+   "tags": [
+    "IBM"
+   ],
+   "publishedAt": "2026-12-03T12:00:38Z",
+   "durationSeconds": 724,
+   "isShort": false,
+   "viewCount": 41545,
+   "likeCount": 1273,
+   "url": "https://www.youtube.com/watch?v=q90cWKfItQU",
+   "topic": "Learning AI & Career",
+   "related": [],
+   "style": "Listicle",
+   "concepts": [],
+   "scannedAt": "2026-12-04T02:43:59.666Z"
   }
  ],
- "lastScanAt": "2026-12-03T02:44:41.608Z",
- "lastPublishedAt": "2026-12-02T17:00:13Z"
+ "lastScanAt": "2026-12-04T02:43:59.666Z",
+ "lastPublishedAt": "2026-12-03T12:00:38Z"
 }

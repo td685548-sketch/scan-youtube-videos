@@ -1052,7 +1052,9 @@
   "qbDXa-lk42U",
   "J2xSrDdZSLQ",
   "cutv5WGp1jg",
-  "pna9nPdu6qw"
+  "pna9nPdu6qw",
+  "jdpHIp1M5vs",
+  "L1bHVDSvnXM"
  ],
  "videos": [
   {
@@ -12335,8 +12337,59 @@
     "Agents"
    ],
    "scannedAt": "2026-12-03T02:44:41.608Z"
+  },
+  {
+   "id": "jdpHIp1M5vs",
+   "title": "Base44 vs AI Coding Tools: What's Actually Different",
+   "description": "Get started with Base44 for free: https://base44.pxf.io/QYrkgP Everyone keeps asking me which AI coding tool they should use. In this video, I'm breaking down the three major categories of AI coding tools, explaining what each one is actually built for, and running the exact same task through three ",
+   "tags": [
+    "tech with tim",
+    "Base44",
+    "Base Code",
+    "Base44 vs AI coding tools",
+    "Base44 Base Code",
+    "Base44 vs Cursor",
+    "Base44 vs Lovable",
+    "AI coding tools",
+    "AI coding agents",
+    "Claude Code"
+   ],
+   "publishedAt": "2026-12-03T14:20:45Z",
+   "durationSeconds": 982,
+   "isShort": false,
+   "viewCount": 6414,
+   "likeCount": 45,
+   "url": "https://www.youtube.com/watch?v=jdpHIp1M5vs",
+   "topic": "AI Coding & App Building",
+   "related": [],
+   "style": "Comparison",
+   "concepts": [
+    "Agents"
+   ],
+   "scannedAt": "2026-12-04T02:43:59.666Z"
+  },
+  {
+   "id": "L1bHVDSvnXM",
+   "title": "3 Things That Go Wrong as Context Fills",
+   "description": "What happens as your AI's context window fills up? Three things, and they all cost you. First, money: every message resends the entire context to the model, so one tool that dumps a giant result gets paid for over and over, turn after turn. Second, speed: the model has to read more context before ev",
+   "tags": [
+    "tech with tim"
+   ],
+   "publishedAt": "2026-12-03T12:00:02Z",
+   "durationSeconds": 56,
+   "isShort": true,
+   "viewCount": 1194,
+   "likeCount": 46,
+   "url": "https://www.youtube.com/shorts/L1bHVDSvnXM",
+   "topic": "AI Coding & App Building",
+   "related": [
+    "RAG, Memory & Knowledge"
+   ],
+   "style": "Explainer",
+   "concepts": [],
+   "scannedAt": "2026-12-04T02:43:59.666Z"
   }
  ],
- "lastScanAt": "2026-12-03T02:44:41.608Z",
- "lastPublishedAt": "2026-12-02T12:00:21Z"
+ "lastScanAt": "2026-12-04T02:43:59.666Z",
+ "lastPublishedAt": "2026-12-03T14:20:45Z"
 }

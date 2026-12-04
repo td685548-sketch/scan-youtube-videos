@@ -623,7 +623,9 @@
   "6R91AFHNtmk",
   "Z2Uvw0l_wVA",
   "8WdtAT2WrIE",
-  "_V_8W_-eeJg"
+  "_V_8W_-eeJg",
+  "GyqyuaU7bkI",
+  "4HnPPunVAco"
  ],
  "videos": [
   {
@@ -12333,8 +12335,52 @@
     "Automation"
    ],
    "scannedAt": "2026-12-03T02:44:41.608Z"
+  },
+  {
+   "id": "GyqyuaU7bkI",
+   "title": "How to learn AI from zero for your business: the exact order (5 steps)",
+   "description": "How to learn AI from zero for your business, in the order that works. Five stops built for business owners, not developers, and each one gives you something you use the same week. Why the order matters: every stop uses the one before it. An AI employee that doesn't know your business, can't write li",
+   "tags": [],
+   "publishedAt": "2026-12-04T00:00:40Z",
+   "durationSeconds": 135,
+   "isShort": true,
+   "viewCount": 38,
+   "likeCount": 2,
+   "url": "https://www.youtube.com/shorts/GyqyuaU7bkI",
+   "topic": "Learning AI & Career",
+   "related": [
+    "Business & Making Money",
+    "AI Agents & Digital Workers"
+   ],
+   "style": "Roadmap / Learning guide",
+   "concepts": [
+    "Digital Workers"
+   ],
+   "scannedAt": "2026-12-04T02:43:59.666Z"
+  },
+  {
+   "id": "4HnPPunVAco",
+   "title": "AI agent vs AI employee: the difference between doing a task and owning a job",
+   "description": "The difference between an AI agent and an AI employee. AI employee isn't an official term. I made it up because most agents get a task, do it and disappear. Tomorrow they start from zero. A task is \"draft this email.\" A job is the whole inbox, every day. Scan it, sort it, flag what needs you, attach",
+   "tags": [],
+   "publishedAt": "2026-12-03T19:01:26Z",
+   "durationSeconds": 134,
+   "isShort": true,
+   "viewCount": 48,
+   "likeCount": 1,
+   "url": "https://www.youtube.com/shorts/4HnPPunVAco",
+   "topic": "AI Agents & Digital Workers",
+   "related": [
+    "Business & Making Money"
+   ],
+   "style": "Explainer",
+   "concepts": [
+    "Agents",
+    "Digital Workers"
+   ],
+   "scannedAt": "2026-12-04T02:43:59.666Z"
   }
  ],
- "lastScanAt": "2026-12-03T02:44:41.608Z",
- "lastPublishedAt": "2026-12-02T19:00:41Z"
+ "lastScanAt": "2026-12-04T02:43:59.666Z",
+ "lastPublishedAt": "2026-12-04T00:00:40Z"
 }
