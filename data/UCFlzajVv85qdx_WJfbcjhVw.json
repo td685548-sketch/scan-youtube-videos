@@ -319,7 +319,8 @@
   "VxeBX9qZL48",
   "YQlziLFhVaI",
   "n9FXFyo-rbo",
-  "3oPIWgAOX9I"
+  "3oPIWgAOX9I",
+  "UzVM4soOzlQ"
  ],
  "videos": [
   {
@@ -9200,8 +9201,40 @@
     "Agents"
    ],
    "scannedAt": "2026-12-03T02:44:41.608Z"
+  },
+  {
+   "id": "UzVM4soOzlQ",
+   "title": "If You Don’t Understand Audits, You Don’t Understand Selling AI",
+   "description": "On December 23rd, I’m closing applications for my 1:1 mentorship to start & scale your AI agency to $10k/mo. Apply before then to save your spot:https://go.jmsolutionss.digital/0deedb13 The fastest way to go from beginner → AI Automator: https://go.jmsolutionss.digital/8f10c664 In this video, I show",
+   "tags": [
+    "AI audit",
+    "how to do an AI audit",
+    "AI agency",
+    "AI automation agency",
+    "how to sell AI services",
+    "selling AI to businesses",
+    "AI consulting",
+    "AI automation",
+    "AI audit for business",
+    "how to get AI agency clients"
+   ],
+   "publishedAt": "2026-12-04T22:50:56Z",
+   "durationSeconds": 1668,
+   "isShort": false,
+   "viewCount": 320,
+   "likeCount": 12,
+   "url": "https://www.youtube.com/watch?v=UzVM4soOzlQ",
+   "topic": "Business & Making Money",
+   "related": [
+    "Automation & Workflows"
+   ],
+   "style": "Explainer",
+   "concepts": [
+    "Automation"
+   ],
+   "scannedAt": "2026-12-05T02:44:06.112Z"
   }
  ],
- "lastScanAt": "2026-12-04T02:43:59.666Z",
- "lastPublishedAt": "2026-12-02T12:14:24Z"
+ "lastScanAt": "2026-12-05T02:44:06.112Z",
+ "lastPublishedAt": "2026-12-04T22:50:56Z"
 }

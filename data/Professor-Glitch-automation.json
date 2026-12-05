@@ -625,7 +625,9 @@
   "8WdtAT2WrIE",
   "_V_8W_-eeJg",
   "GyqyuaU7bkI",
-  "4HnPPunVAco"
+  "4HnPPunVAco",
+  "G2Yz1r1gsQg",
+  "QkrBELvCkc8"
  ],
  "videos": [
   {
@@ -12379,8 +12381,49 @@
     "Digital Workers"
    ],
    "scannedAt": "2026-12-04T02:43:59.666Z"
+  },
+  {
+   "id": "G2Yz1r1gsQg",
+   "title": "You can make videos like this for your business now",
+   "description": "Every face, voice and gunshot in this trailer is AI. Same skills work for your launch video, your ads, your explainers. My AI Film course is live inside my community. If you're interested, the link is in my profile. #aivideo #aifilm #videomarketing #smallbusiness #claudeai #professorglitch",
+   "tags": [],
+   "publishedAt": "2026-12-05T00:00:44Z",
+   "durationSeconds": 62,
+   "isShort": true,
+   "viewCount": 17,
+   "likeCount": 0,
+   "url": "https://www.youtube.com/shorts/G2Yz1r1gsQg",
+   "topic": "Business & Making Money",
+   "related": [
+    "AI News & Models"
+   ],
+   "style": "General / Commentary",
+   "concepts": [],
+   "scannedAt": "2026-12-05T02:44:06.112Z"
+  },
+  {
+   "id": "QkrBELvCkc8",
+   "title": "How to go past ChatGPT and build an AI agent that does real work for you",
+   "description": "How to move past chatting with ChatGPT and build an AI agent that does the real work. Think of the chatbot as an engine on the ground. An agent is the car you build around it, and you stay in the driver's seat for anything high stakes. 1. Tools. Connect Gmail, your calendar and your systems so it ca",
+   "tags": [],
+   "publishedAt": "2026-12-04T19:00:46Z",
+   "durationSeconds": 155,
+   "isShort": true,
+   "viewCount": 33,
+   "likeCount": 1,
+   "url": "https://www.youtube.com/shorts/QkrBELvCkc8",
+   "topic": "AI Agents & Digital Workers",
+   "related": [
+    "Learning AI & Career"
+   ],
+   "style": "Explainer",
+   "concepts": [
+    "Agents",
+    "Digital Workers"
+   ],
+   "scannedAt": "2026-12-05T02:44:06.112Z"
   }
  ],
- "lastScanAt": "2026-12-04T02:43:59.666Z",
- "lastPublishedAt": "2026-12-04T00:00:40Z"
+ "lastScanAt": "2026-12-05T02:44:06.112Z",
+ "lastPublishedAt": "2026-12-05T00:00:44Z"
 }

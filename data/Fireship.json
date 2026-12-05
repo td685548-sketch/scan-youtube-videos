@@ -176,7 +176,8 @@
   "Jatwf_XOncE",
   "sPGzM3ktJVE",
   "Me_NU5PI8Vk",
-  "_uakNjlJ718"
+  "_uakNjlJ718",
+  "jB7dhzsucMs"
  ],
  "videos": [
   {
@@ -2533,8 +2534,32 @@
    "style": "News / Breakdown",
    "concepts": [],
    "scannedAt": "2026-12-03T02:44:41.608Z"
+  },
+  {
+   "id": "jB7dhzsucMs",
+   "title": "I tried Amazon's new open-weight model... can it beat China?",
+   "description": "Exa gives your agents the largest index of public and private data. Get $50 in free API credits: https://exa.ai/fireship Amazon just dropped Ergo, a 1.1 trillion parameter open-weight coding model built to give enterprises an American alternative to Chinese models like Kimi. Let's see if it's actual",
+   "tags": [
+    "webdev",
+    "app development",
+    "lesson",
+    "tutorial"
+   ],
+   "publishedAt": "2026-12-04T16:48:06Z",
+   "durationSeconds": 347,
+   "isShort": false,
+   "viewCount": 677196,
+   "likeCount": 10305,
+   "url": "https://www.youtube.com/watch?v=jB7dhzsucMs",
+   "topic": "AI News & Models",
+   "related": [
+    "AI Coding & App Building"
+   ],
+   "style": "News / Breakdown",
+   "concepts": [],
+   "scannedAt": "2026-12-05T02:44:06.112Z"
   }
  ],
- "lastScanAt": "2026-12-04T02:43:59.666Z",
- "lastPublishedAt": "2026-12-02T19:53:19Z"
+ "lastScanAt": "2026-12-05T02:44:06.112Z",
+ "lastPublishedAt": "2026-12-04T16:48:06Z"
 }

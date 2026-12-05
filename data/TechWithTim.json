@@ -1054,7 +1054,9 @@
   "cutv5WGp1jg",
   "pna9nPdu6qw",
   "jdpHIp1M5vs",
-  "L1bHVDSvnXM"
+  "L1bHVDSvnXM",
+  "KaHryxOAMzY",
+  "NELqONo863I"
  ],
  "videos": [
   {
@@ -12388,8 +12390,61 @@
    "style": "Explainer",
    "concepts": [],
    "scannedAt": "2026-12-04T02:43:59.666Z"
+  },
+  {
+   "id": "KaHryxOAMzY",
+   "title": "I Rebuilt a $1M AI Startup With Claude (Full Build)",
+   "description": "Get started with Cloudinary for free, and get 3 extra credits with my link: https://cloudinary.com/pages/techwithtim/ I rebuild Virtual Staging AI, the real estate app that reached a million dollars in revenue in just under a year, using Claude Code and the official Cloudinary plugin. We build my ve",
+   "tags": [
+    "tech with tim",
+    "claude code",
+    "claude",
+    "cloudinary",
+    "ai startup",
+    "rebuild ai startup",
+    "virtual staging ai",
+    "ai virtual staging",
+    "real estate ai",
+    "ai real estate app"
+   ],
+   "publishedAt": "2026-12-04T20:00:07Z",
+   "durationSeconds": 1027,
+   "isShort": false,
+   "viewCount": 7219,
+   "likeCount": 84,
+   "url": "https://www.youtube.com/watch?v=KaHryxOAMzY",
+   "topic": "AI Coding & App Building",
+   "related": [
+    "Business & Making Money"
+   ],
+   "style": "Case study / Build-along",
+   "concepts": [],
+   "scannedAt": "2026-12-05T02:44:06.112Z"
+  },
+  {
+   "id": "NELqONo863I",
+   "title": "Why Scraping a Page Can Break Your AI",
+   "description": "How many tokens does scraping a web page actually cost? Way more than you'd think. In a price-and-stock check across seven retail sites like Walmart and Best Buy, the only things that matter are the price and whether it's in stock. But grab the whole page and you're pulling hundreds of thousands of ",
+   "tags": [
+    "tech with tim"
+   ],
+   "publishedAt": "2026-12-04T12:00:24Z",
+   "durationSeconds": 51,
+   "isShort": true,
+   "viewCount": 2085,
+   "likeCount": 54,
+   "url": "https://www.youtube.com/shorts/NELqONo863I",
+   "topic": "MCP, APIs & Integrations",
+   "related": [
+    "RAG, Memory & Knowledge"
+   ],
+   "style": "Explainer",
+   "concepts": [
+    "Agents"
+   ],
+   "scannedAt": "2026-12-05T02:44:06.112Z"
   }
  ],
- "lastScanAt": "2026-12-04T02:43:59.666Z",
- "lastPublishedAt": "2026-12-03T14:20:45Z"
+ "lastScanAt": "2026-12-05T02:44:06.112Z",
+ "lastPublishedAt": "2026-12-04T20:00:07Z"
 }

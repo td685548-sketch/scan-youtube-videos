@@ -729,7 +729,9 @@
   "j04HOCQgRrA",
   "z154n4aT5bw",
   "RftbME3RVM4",
-  "q90cWKfItQU"
+  "q90cWKfItQU",
+  "XXQ0UUxUV90",
+  "nPVx2GXAG4Y"
  ],
  "videos": [
   {
@@ -13637,8 +13639,27 @@
    "style": "Listicle",
    "concepts": [],
    "scannedAt": "2026-12-04T02:43:59.666Z"
+  },
+  {
+   "id": "nPVx2GXAG4Y",
+   "title": "The year AI broke math: 2026 in review",
+   "description": "Visit Mixture of Experts podcast page to get more AI content → https://ibm.biz/~0PDbQslg1 This week on Mixture of Experts, host David Zax is joined by Kush Varshney for a special look back at the year AI shook up math. First, Anthropic mathematician Levent Alpöge released a claimed proof of the Riem",
+   "tags": [
+    "IBM"
+   ],
+   "publishedAt": "2026-12-04T09:30:31Z",
+   "durationSeconds": 3980,
+   "isShort": false,
+   "viewCount": 7920,
+   "likeCount": 54,
+   "url": "https://www.youtube.com/watch?v=nPVx2GXAG4Y",
+   "topic": "AI News & Models",
+   "related": [],
+   "style": "General / Commentary",
+   "concepts": [],
+   "scannedAt": "2026-12-05T02:44:06.112Z"
   }
  ],
- "lastScanAt": "2026-12-04T02:43:59.666Z",
- "lastPublishedAt": "2026-12-03T12:00:38Z"
+ "lastScanAt": "2026-12-05T02:44:06.112Z",
+ "lastPublishedAt": "2026-12-04T17:00:10Z"
 }
