@@ -1056,7 +1056,8 @@
   "jdpHIp1M5vs",
   "L1bHVDSvnXM",
   "KaHryxOAMzY",
-  "NELqONo863I"
+  "NELqONo863I",
+  "IUZNxUA3n1w"
  ],
  "videos": [
   {
@@ -12443,8 +12444,31 @@
     "Agents"
    ],
    "scannedAt": "2026-12-05T02:44:06.112Z"
+  },
+  {
+   "id": "IUZNxUA3n1w",
+   "title": "3 Questions Before Adding Any AI Tool",
+   "description": "How do you stop AI tools from quietly draining your budget? Before adding any tool to your agent, ask three questions: what does it return, how big is that return, and how often is it used. The trick is to check your context before and after you call the tool. Is it handing back a clean raw response",
+   "tags": [
+    "tech with tim"
+   ],
+   "publishedAt": "2026-12-05T12:00:21Z",
+   "durationSeconds": 35,
+   "isShort": true,
+   "viewCount": 1952,
+   "likeCount": 41,
+   "url": "https://www.youtube.com/shorts/IUZNxUA3n1w",
+   "topic": "AI Agents & Digital Workers",
+   "related": [
+    "MCP, APIs & Integrations"
+   ],
+   "style": "Explainer",
+   "concepts": [
+    "Agents"
+   ],
+   "scannedAt": "2026-12-06T02:43:53.590Z"
   }
  ],
- "lastScanAt": "2026-12-05T02:44:06.112Z",
- "lastPublishedAt": "2026-12-04T20:00:07Z"
+ "lastScanAt": "2026-12-06T02:43:53.590Z",
+ "lastPublishedAt": "2026-12-05T12:00:21Z"
 }

@@ -627,7 +627,9 @@
   "GyqyuaU7bkI",
   "4HnPPunVAco",
   "G2Yz1r1gsQg",
-  "QkrBELvCkc8"
+  "QkrBELvCkc8",
+  "IMO1b-QN8VU",
+  "DZroe0Ac4v0"
  ],
  "videos": [
   {
@@ -12422,8 +12424,52 @@
     "Digital Workers"
    ],
    "scannedAt": "2026-12-05T02:44:06.112Z"
+  },
+  {
+   "id": "IMO1b-QN8VU",
+   "title": "How to make an AI agent do real work for your business (Claude Code, step by step)",
+   "description": "How to use an AI agent for real business work, not just answers. In a chat with ChatGPT or Claude, the AI advises and you're the hands: you copy the answer out, build the report, write the ads, check the numbers and send it. An AI agent like Claude Code gets the whole job. Same kind of AI model unde",
+   "tags": [],
+   "publishedAt": "2026-12-06T00:01:09Z",
+   "durationSeconds": 127,
+   "isShort": true,
+   "viewCount": 8,
+   "likeCount": 0,
+   "url": "https://www.youtube.com/shorts/IMO1b-QN8VU",
+   "topic": "AI Agents & Digital Workers",
+   "related": [
+    "Business & Making Money"
+   ],
+   "style": "Step-by-step tutorial",
+   "concepts": [
+    "Agents",
+    "Digital Workers"
+   ],
+   "scannedAt": "2026-12-06T02:43:53.590Z"
+  },
+  {
+   "id": "DZroe0Ac4v0",
+   "title": "4 ways to make money with AI whether you have a job or your own business",
+   "description": "How to make money with AI, whether you work a job or you're building something of your own. Four doors. 1. Free up your own hours. Build an AI employee for the heavy part of your job, like the inbox, reports and follow-ups. Those hours feed every other door. 2. Become the person who automates at wor",
+   "tags": [],
+   "publishedAt": "2026-12-05T19:01:01Z",
+   "durationSeconds": 180,
+   "isShort": true,
+   "viewCount": 53,
+   "likeCount": 2,
+   "url": "https://www.youtube.com/shorts/DZroe0Ac4v0",
+   "topic": "Business & Making Money",
+   "related": [
+    "Automation & Workflows"
+   ],
+   "style": "Listicle",
+   "concepts": [
+    "Automation",
+    "Digital Workers"
+   ],
+   "scannedAt": "2026-12-06T02:43:53.590Z"
   }
  ],
- "lastScanAt": "2026-12-05T02:44:06.112Z",
- "lastPublishedAt": "2026-12-05T00:00:44Z"
+ "lastScanAt": "2026-12-06T02:43:53.590Z",
+ "lastPublishedAt": "2026-12-06T00:01:09Z"
 }
