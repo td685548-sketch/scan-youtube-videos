@@ -629,7 +629,9 @@
   "G2Yz1r1gsQg",
   "QkrBELvCkc8",
   "IMO1b-QN8VU",
-  "DZroe0Ac4v0"
+  "DZroe0Ac4v0",
+  "jeFfvZEgAm0",
+  "E5BOMsA2QX0"
  ],
  "videos": [
   {
@@ -12468,8 +12470,51 @@
     "Digital Workers"
    ],
    "scannedAt": "2026-12-06T02:43:53.590Z"
+  },
+  {
+   "id": "jeFfvZEgAm0",
+   "title": "How to organize a messy shared drive with AI (Claude Code, plan mode first)",
+   "description": "How to organize a messy shared drive with AI, step by step. Almost every small business has this folder: years of invoices, quotes, price lists and contracts, nothing named right, and nobody knows which version is the real one. In the video it's a made-up plumbing company's shared drive with a few t",
+   "tags": [],
+   "publishedAt": "2026-12-07T00:00:57Z",
+   "durationSeconds": 144,
+   "isShort": true,
+   "viewCount": 14,
+   "likeCount": 0,
+   "url": "https://www.youtube.com/shorts/jeFfvZEgAm0",
+   "topic": "AI Coding & App Building",
+   "related": [
+    "Automation & Workflows"
+   ],
+   "style": "Step-by-step tutorial",
+   "concepts": [
+    "Automation"
+   ],
+   "scannedAt": "2026-12-07T02:43:56.206Z"
+  },
+  {
+   "id": "E5BOMsA2QX0",
+   "title": "★ What AI can do once it's connected to your CRM, your store and your help desk",
+   "description": "How to connect AI to your business tools, and what changes once it can read your data and take actions. ChatGPT and Claude can search the web, but they can't see your CRM, your Shopify store or your support tickets until you connect them. Most business apps have an API, and AI connectors are built o",
+   "tags": [],
+   "publishedAt": "2026-12-06T15:00:42Z",
+   "durationSeconds": 177,
+   "isShort": true,
+   "viewCount": 40,
+   "likeCount": 0,
+   "url": "https://www.youtube.com/shorts/E5BOMsA2QX0",
+   "topic": "MCP, APIs & Integrations",
+   "related": [
+    "Business & Making Money"
+   ],
+   "style": "Explainer",
+   "concepts": [
+    "Automation",
+    "Agents"
+   ],
+   "scannedAt": "2026-12-07T02:43:56.206Z"
   }
  ],
- "lastScanAt": "2026-12-06T02:43:53.590Z",
- "lastPublishedAt": "2026-12-06T00:01:09Z"
+ "lastScanAt": "2026-12-07T02:43:56.206Z",
+ "lastPublishedAt": "2026-12-07T00:00:57Z"
 }

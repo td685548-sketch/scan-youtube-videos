@@ -1057,7 +1057,9 @@
   "L1bHVDSvnXM",
   "KaHryxOAMzY",
   "NELqONo863I",
-  "IUZNxUA3n1w"
+  "IUZNxUA3n1w",
+  "GB_BtdCnAIE",
+  "CI50KGkRveM"
  ],
  "videos": [
   {
@@ -12467,8 +12469,61 @@
     "Agents"
    ],
    "scannedAt": "2026-12-06T02:43:53.590Z"
+  },
+  {
+   "id": "GB_BtdCnAIE",
+   "title": "The Best Local AI Model for Every Budget in 2026 (Full Guide)",
+   "description": "Get The AI Stack I Run My Business On, free from HubSpot: https://clickhubspot.com/Tim In this video I show you the best local AI models for 10 different budgets, from the old computer you already own up to a half a million dollar server. For each level you get an example setup, what it costs right ",
+   "tags": [
+    "local ai models",
+    "local ai",
+    "best local ai model",
+    "run ai locally",
+    "local llm",
+    "ollama",
+    "local ai for every budget",
+    "qwen 3.8",
+    "qwen 3.8 flash-next",
+    "gpt-oss 120b"
+   ],
+   "publishedAt": "2026-12-06T15:43:32Z",
+   "durationSeconds": 1180,
+   "isShort": false,
+   "viewCount": 15481,
+   "likeCount": 224,
+   "url": "https://www.youtube.com/watch?v=GB_BtdCnAIE",
+   "topic": "AI News & Models",
+   "related": [
+    "Learning AI & Career"
+   ],
+   "style": "Roadmap / Learning guide",
+   "concepts": [],
+   "scannedAt": "2026-12-07T02:43:56.206Z"
+  },
+  {
+   "id": "CI50KGkRveM",
+   "title": "Dec 06   5 Concepts for Coding With AI Agents",
+   "description": "Why do coding agents keep messing up, and how do you fix it? It comes down to five concepts: the context window, planning, verification loops, rules and files, and tools. An AI agent is way more than autocomplete, it reads your files, runs commands, checks the output, and loops until it thinks it's ",
+   "tags": [
+    "tech with tim"
+   ],
+   "publishedAt": "2026-12-06T12:00:12Z",
+   "durationSeconds": 51,
+   "isShort": true,
+   "viewCount": 2942,
+   "likeCount": 104,
+   "url": "https://www.youtube.com/shorts/CI50KGkRveM",
+   "topic": "AI Coding & App Building",
+   "related": [
+    "AI Agents & Digital Workers"
+   ],
+   "style": "Listicle",
+   "concepts": [
+    "Agents"
+   ],
+   "scannedAt": "2026-12-07T02:43:56.206Z"
   }
  ],
- "lastScanAt": "2026-12-06T02:43:53.590Z",
- "lastPublishedAt": "2026-12-05T12:00:21Z"
+ "lastScanAt": "2026-12-07T02:43:56.206Z",
+ "lastPublishedAt": "2026-12-06T15:43:32Z"
 }

@@ -731,7 +731,8 @@
   "RftbME3RVM4",
   "q90cWKfItQU",
   "XXQ0UUxUV90",
-  "nPVx2GXAG4Y"
+  "nPVx2GXAG4Y",
+  "TmtNq5pELvk"
  ],
  "videos": [
   {
@@ -13658,8 +13659,31 @@
    "style": "General / Commentary",
    "concepts": [],
    "scannedAt": "2026-12-05T02:44:06.112Z"
+  },
+  {
+   "id": "TmtNq5pELvk",
+   "title": "What Is Semantic Routing? Smarter Model Selection for AI Agents",
+   "description": "Learn more about AI Agents here → https://ibm.biz/~USAQPeWkM One LLM shouldn't handle every AI agent request. Grace Ableidinger explains how semantic routing chooses models based on difficulty, reasoning, security, language, and cached context. Learn how smarter routing can reduce cost and latency w",
+   "tags": [
+    "IBM"
+   ],
+   "publishedAt": "2026-12-06T12:00:05Z",
+   "durationSeconds": 444,
+   "isShort": false,
+   "viewCount": 55101,
+   "likeCount": 686,
+   "url": "https://www.youtube.com/watch?v=TmtNq5pELvk",
+   "topic": "AI Agents & Digital Workers",
+   "related": [
+    "AI News & Models"
+   ],
+   "style": "Explainer",
+   "concepts": [
+    "Agents"
+   ],
+   "scannedAt": "2026-12-07T02:43:56.206Z"
   }
  ],
- "lastScanAt": "2026-12-06T02:43:53.590Z",
- "lastPublishedAt": "2026-12-04T17:00:10Z"
+ "lastScanAt": "2026-12-07T02:43:56.206Z",
+ "lastPublishedAt": "2026-12-06T12:00:05Z"
 }
