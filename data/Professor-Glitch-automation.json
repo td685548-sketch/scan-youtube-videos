@@ -631,7 +631,9 @@
   "IMO1b-QN8VU",
   "DZroe0Ac4v0",
   "jeFfvZEgAm0",
-  "E5BOMsA2QX0"
+  "E5BOMsA2QX0",
+  "HdaLu39Emro",
+  "tpmMQn1A9ZM"
  ],
  "videos": [
   {
@@ -12513,8 +12515,52 @@
     "Agents"
    ],
    "scannedAt": "2026-12-07T02:43:56.206Z"
+  },
+  {
+   "id": "HdaLu39Emro",
+   "title": "How a $20,000 AI automation project for a small business actually goes, start to finish",
+   "description": "How an AI automation project for a small business actually goes, from the first call to the monthly retainer. Every number here is an example, not a promise of income. The example client is a property management company with 35 staff and about 400 maintenance requests a week coming in by text, email",
+   "tags": [],
+   "publishedAt": "2026-12-08T00:00:50Z",
+   "durationSeconds": 177,
+   "isShort": true,
+   "viewCount": 19,
+   "likeCount": 0,
+   "url": "https://www.youtube.com/shorts/HdaLu39Emro",
+   "topic": "Business & Making Money",
+   "related": [
+    "Automation & Workflows"
+   ],
+   "style": "Case study / Build-along",
+   "concepts": [
+    "Automation"
+   ],
+   "scannedAt": "2026-12-08T02:44:11.613Z"
+  },
+  {
+   "id": "tpmMQn1A9ZM",
+   "title": "How a team of AI agents can do the work of many hires in your business",
+   "description": "What a team of AI agents can do in a business today, and why it's more than writing text. Data analysis, data entry, email, reception, websites, listings, marketing campaigns. A few years ago that would have sounded impossible. Today I run most of it with a team of AI agents. They edit my videos, bu",
+   "tags": [],
+   "publishedAt": "2026-12-07T19:00:33Z",
+   "durationSeconds": 88,
+   "isShort": true,
+   "viewCount": 10,
+   "likeCount": 0,
+   "url": "https://www.youtube.com/shorts/tpmMQn1A9ZM",
+   "topic": "AI Agents & Digital Workers",
+   "related": [
+    "Business & Making Money"
+   ],
+   "style": "Explainer",
+   "concepts": [
+    "Agents",
+    "Digital Workers",
+    "Automation"
+   ],
+   "scannedAt": "2026-12-08T02:44:11.613Z"
   }
  ],
- "lastScanAt": "2026-12-07T02:43:56.206Z",
- "lastPublishedAt": "2026-12-07T00:00:57Z"
+ "lastScanAt": "2026-12-08T02:44:11.613Z",
+ "lastPublishedAt": "2026-12-08T00:00:50Z"
 }

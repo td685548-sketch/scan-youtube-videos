@@ -732,7 +732,8 @@
   "q90cWKfItQU",
   "XXQ0UUxUV90",
   "nPVx2GXAG4Y",
-  "TmtNq5pELvk"
+  "TmtNq5pELvk",
+  "ueLPr_YjAnY"
  ],
  "videos": [
   {
@@ -13682,8 +13683,32 @@
     "Agents"
    ],
    "scannedAt": "2026-12-07T02:43:56.206Z"
+  },
+  {
+   "id": "ueLPr_YjAnY",
+   "title": "DevSecOps for AI Coding Agents: Why Scanning Isn’t Enough",
+   "description": "Learn more about DevSecOps here → https://ibm.biz/~t6n4TVHxn Secure code is only part of securing AI development. Jeff Crume explains how DevSecOps governs AI coding agents through scanning, testing, access controls, validation, and human approval. Learn why agentic security must extend beyond gener",
+   "tags": [
+    "IBM"
+   ],
+   "publishedAt": "2026-12-07T12:00:14Z",
+   "durationSeconds": 662,
+   "isShort": false,
+   "viewCount": 21912,
+   "likeCount": 325,
+   "url": "https://www.youtube.com/watch?v=ueLPr_YjAnY",
+   "topic": "AI Risks & Safety",
+   "related": [
+    "AI Coding & App Building",
+    "AI Agents & Digital Workers"
+   ],
+   "style": "Explainer",
+   "concepts": [
+    "Agents"
+   ],
+   "scannedAt": "2026-12-08T02:44:11.613Z"
   }
  ],
- "lastScanAt": "2026-12-07T02:43:56.206Z",
- "lastPublishedAt": "2026-12-06T12:00:05Z"
+ "lastScanAt": "2026-12-08T02:44:11.613Z",
+ "lastPublishedAt": "2026-12-07T12:00:14Z"
 }

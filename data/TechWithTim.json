@@ -1059,7 +1059,8 @@
   "NELqONo863I",
   "IUZNxUA3n1w",
   "GB_BtdCnAIE",
-  "CI50KGkRveM"
+  "CI50KGkRveM",
+  "H0pgGe2k2f8"
  ],
  "videos": [
   {
@@ -12522,8 +12523,29 @@
     "Agents"
    ],
    "scannedAt": "2026-12-07T02:43:56.206Z"
+  },
+  {
+   "id": "H0pgGe2k2f8",
+   "title": "Local AI Explained: The Right Model for Your Budget",
+   "description": "Think you need expensive hardware to run powerful AI models? Think again. Your current computer might be more capable than you realize! I'm breaking down 10 budgets, from old computers to $500K servers, showing which models you can run, how fast they perform, and when upgrading is actually worth it.",
+   "tags": [
+    "tech with tim"
+   ],
+   "publishedAt": "2026-12-07T11:50:06Z",
+   "durationSeconds": 67,
+   "isShort": true,
+   "viewCount": 3376,
+   "likeCount": 122,
+   "url": "https://www.youtube.com/shorts/H0pgGe2k2f8",
+   "topic": "AI News & Models",
+   "related": [
+    "Learning AI & Career"
+   ],
+   "style": "Explainer",
+   "concepts": [],
+   "scannedAt": "2026-12-08T02:44:11.613Z"
   }
  ],
- "lastScanAt": "2026-12-07T02:43:56.206Z",
- "lastPublishedAt": "2026-12-06T15:43:32Z"
+ "lastScanAt": "2026-12-08T02:44:11.613Z",
+ "lastPublishedAt": "2026-12-07T11:50:06Z"
 }

@@ -68,7 +68,8 @@
   "j3eQoooC7wc",
   "0Kw6_DTZPrY",
   "583ThJIqQ7k",
-  "KGA7B_c_S4s"
+  "KGA7B_c_S4s",
+  "S402tNrNeg4"
  ],
  "videos": [
   {
@@ -1279,8 +1280,27 @@
    "style": "News / Breakdown",
    "concepts": [],
    "scannedAt": "2026-11-20T02:44:10.769Z"
+  },
+  {
+   "id": "S402tNrNeg4",
+   "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+   "description": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks. Plus, of course, the internal model results that say how u",
+   "tags": [],
+   "publishedAt": "2026-12-07T15:40:40Z",
+   "durationSeconds": 1384,
+   "isShort": false,
+   "viewCount": 75793,
+   "likeCount": 1446,
+   "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+   "topic": "AI Risks & Safety",
+   "related": [
+    "AI News & Models"
+   ],
+   "style": "News / Breakdown",
+   "concepts": [],
+   "scannedAt": "2026-12-08T02:44:11.613Z"
   }
  ],
- "lastScanAt": "2026-12-07T02:43:56.206Z",
- "lastPublishedAt": "2026-11-19T20:03:10Z"
+ "lastScanAt": "2026-12-08T02:44:11.613Z",
+ "lastPublishedAt": "2026-12-07T15:40:40Z"
 }
