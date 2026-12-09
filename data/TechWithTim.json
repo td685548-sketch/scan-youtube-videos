@@ -1060,7 +1060,9 @@
   "IUZNxUA3n1w",
   "GB_BtdCnAIE",
   "CI50KGkRveM",
-  "H0pgGe2k2f8"
+  "H0pgGe2k2f8",
+  "fDeu6fJuZLI",
+  "SVIewHl7lEc"
  ],
  "videos": [
   {
@@ -12544,8 +12546,61 @@
    "style": "Explainer",
    "concepts": [],
    "scannedAt": "2026-12-08T02:44:11.613Z"
+  },
+  {
+   "id": "fDeu6fJuZLI",
+   "title": "Claude + Happy Wan = Insane AI Movies",
+   "description": "🎁 Free Claude skills and HappyWan workflows 👉https://bit.ly/4AzjTTL Use this promo code to get up to 75% off Higgsfield plan: HIGGSGIFT_75 Every shot at the start of this video was made with Happy Wan (codename Black Falcon), a brand new AI video model, and directed by Claude, including one where ",
+   "tags": [
+    "tech with tim",
+    "happy wan",
+    "happy wan ai",
+    "higgsfield",
+    "higgsfield happy wan",
+    "black falcon",
+    "claude",
+    "claude code",
+    "claude ai",
+    "ai movie"
+   ],
+   "publishedAt": "2026-12-08T13:00:24Z",
+   "durationSeconds": 814,
+   "isShort": false,
+   "viewCount": 8851,
+   "likeCount": 81,
+   "url": "https://www.youtube.com/watch?v=fDeu6fJuZLI",
+   "topic": "AI News & Models",
+   "related": [
+    "AI Coding & App Building"
+   ],
+   "style": "Case study / Build-along",
+   "concepts": [],
+   "scannedAt": "2026-12-09T02:44:05.301Z"
+  },
+  {
+   "id": "SVIewHl7lEc",
+   "title": "If It's Not in Context, It Doesn't Exist",
+   "description": "What is the context window, really? It's your AI agent's working memory, everything it knows about your project has to fit inside it. If something isn't in there, as far as the agent is concerned, it doesn't exist. Everyone knows it matters, but the key is inspecting what's actually inside. Open a s",
+   "tags": [
+    "tech with tim"
+   ],
+   "publishedAt": "2026-12-08T12:00:03Z",
+   "durationSeconds": 58,
+   "isShort": true,
+   "viewCount": 1515,
+   "likeCount": 47,
+   "url": "https://www.youtube.com/shorts/SVIewHl7lEc",
+   "topic": "RAG, Memory & Knowledge",
+   "related": [
+    "AI Agents & Digital Workers"
+   ],
+   "style": "Explainer",
+   "concepts": [
+    "Agents"
+   ],
+   "scannedAt": "2026-12-09T02:44:05.301Z"
   }
  ],
- "lastScanAt": "2026-12-08T02:44:11.613Z",
- "lastPublishedAt": "2026-12-07T11:50:06Z"
+ "lastScanAt": "2026-12-09T02:44:05.301Z",
+ "lastPublishedAt": "2026-12-08T13:00:24Z"
 }

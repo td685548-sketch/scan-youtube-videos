@@ -733,7 +733,8 @@
   "XXQ0UUxUV90",
   "nPVx2GXAG4Y",
   "TmtNq5pELvk",
-  "ueLPr_YjAnY"
+  "ueLPr_YjAnY",
+  "jWO6xPTQ2ac"
  ],
  "videos": [
   {
@@ -13707,8 +13708,29 @@
     "Agents"
    ],
    "scannedAt": "2026-12-08T02:44:11.613Z"
+  },
+  {
+   "id": "jWO6xPTQ2ac",
+   "title": "Pick a Side: AI Edition | AGI, ASI, Prompt Injection & Other AI Debates",
+   "description": "Learn more about the Different Types of Artificial Intelligence here → https://ibm.biz/~vBGMO65sj Five AI questions. Two experts. No sitting on the fence. Martin Keen and Jeff Crume debate superintelligence, AI understanding, prompt injection, disclosure, and whether AI is making us less capable. Gr",
+   "tags": [
+    "IBM"
+   ],
+   "publishedAt": "2026-12-08T12:00:13Z",
+   "durationSeconds": 719,
+   "isShort": false,
+   "viewCount": 15694,
+   "likeCount": 313,
+   "url": "https://www.youtube.com/watch?v=jWO6xPTQ2ac",
+   "topic": "AI Risks & Safety",
+   "related": [
+    "AI News & Models"
+   ],
+   "style": "General / Commentary",
+   "concepts": [],
+   "scannedAt": "2026-12-09T02:44:05.301Z"
   }
  ],
- "lastScanAt": "2026-12-08T02:44:11.613Z",
- "lastPublishedAt": "2026-12-07T12:00:14Z"
+ "lastScanAt": "2026-12-09T02:44:05.301Z",
+ "lastPublishedAt": "2026-12-08T12:00:13Z"
 }

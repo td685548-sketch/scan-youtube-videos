@@ -633,7 +633,9 @@
   "jeFfvZEgAm0",
   "E5BOMsA2QX0",
   "HdaLu39Emro",
-  "tpmMQn1A9ZM"
+  "tpmMQn1A9ZM",
+  "es807R5Ssq8",
+  "gqMdqzn6K-k"
  ],
  "videos": [
   {
@@ -12559,8 +12561,51 @@
     "Automation"
    ],
    "scannedAt": "2026-12-08T02:44:11.613Z"
+  },
+  {
+   "id": "es807R5Ssq8",
+   "title": "★ The 6 levels of using Claude: which one are you?",
+   "description": "The 6 levels of using Claude, and almost everybody is stuck on level one. Same app, same $20 a month. The gap between a smarter search bar and a team that runs your morning is the level. 1. Chat. Ask, copy the answer out. It may remember your name, but not your price list, so you paste it all in aga",
+   "tags": [],
+   "publishedAt": "2026-12-09T00:00:40Z",
+   "durationSeconds": 176,
+   "isShort": true,
+   "viewCount": 17,
+   "likeCount": 2,
+   "url": "https://www.youtube.com/shorts/es807R5Ssq8",
+   "topic": "Learning AI & Career",
+   "related": [
+    "AI Agents & Digital Workers"
+   ],
+   "style": "Roadmap / Learning guide",
+   "concepts": [
+    "Agents",
+    "Automation"
+   ],
+   "scannedAt": "2026-12-09T02:44:05.301Z"
+  },
+  {
+   "id": "gqMdqzn6K-k",
+   "title": "How to connect AI to your apps with MCP so it does the work",
+   "description": "How to connect your AI to the apps you already use with MCP. Most AI demos end the same way. It hands you an answer, you paste it into your real tool and do the work yourself. MCP removes that step. Think of MCP as a USB port for AI. One standard plug, so your inbox, calendar and sheets all connect ",
+   "tags": [],
+   "publishedAt": "2026-12-08T19:00:29Z",
+   "durationSeconds": 45,
+   "isShort": true,
+   "viewCount": 39,
+   "likeCount": 0,
+   "url": "https://www.youtube.com/shorts/gqMdqzn6K-k",
+   "topic": "MCP, APIs & Integrations",
+   "related": [
+    "Automation & Workflows"
+   ],
+   "style": "Explainer",
+   "concepts": [
+    "Automation"
+   ],
+   "scannedAt": "2026-12-09T02:44:05.301Z"
   }
  ],
- "lastScanAt": "2026-12-08T02:44:11.613Z",
- "lastPublishedAt": "2026-12-08T00:00:50Z"
+ "lastScanAt": "2026-12-09T02:44:05.301Z",
+ "lastPublishedAt": "2026-12-09T00:00:40Z"
 }
