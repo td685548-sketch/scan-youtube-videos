@@ -1062,7 +1062,9 @@
   "CI50KGkRveM",
   "H0pgGe2k2f8",
   "fDeu6fJuZLI",
-  "SVIewHl7lEc"
+  "SVIewHl7lEc",
+  "XK7IjeTLam8",
+  "IOfgWftYsLc"
  ],
  "videos": [
   {
@@ -12599,8 +12601,61 @@
     "Agents"
    ],
    "scannedAt": "2026-12-09T02:44:05.301Z"
+  },
+  {
+   "id": "XK7IjeTLam8",
+   "title": "Do This Instead of Watching Endless Tutorials - How to Learn Python for AI Engineers",
+   "description": "Best courses to learn Python for AI engineers: Python Programming Fundamentals track: https://datacamp.pxf.io/ZVMdrg Associate AI Engineer for Developers track: https://datacamp.pxf.io/JkMrq7 Get 25% off DataCamp and start learning Python for AI today: https://datacamp.pxf.io/oNkenE If you're learni",
+   "tags": [
+    "tech with tim",
+    "learn python for ai engineers",
+    "python for ai engineers",
+    "how to learn python fast",
+    "python for ai",
+    "python roadmap",
+    "90 day python plan",
+    "learn python for ai",
+    "ai engineer roadmap",
+    "how to become an ai engineer"
+   ],
+   "publishedAt": "2026-12-09T13:18:46Z",
+   "durationSeconds": 582,
+   "isShort": false,
+   "viewCount": 26863,
+   "likeCount": 319,
+   "url": "https://www.youtube.com/watch?v=XK7IjeTLam8",
+   "topic": "Learning AI & Career",
+   "related": [
+    "AI Coding & App Building"
+   ],
+   "style": "Roadmap / Learning guide",
+   "concepts": [],
+   "scannedAt": "2026-12-10T02:43:59.964Z"
+  },
+  {
+   "id": "IOfgWftYsLc",
+   "title": "Your AI Has Too Much Junk Loaded",
+   "description": "Want a sharper AI agent that uses fewer tokens? Clean up its context first. Before running anything, inspect what's loaded, most of the time it's junk you don't need and can disable. That saves your usage limits and makes the agent more pointed, because the more information crammed in there, the mor",
+   "tags": [
+    "tech with tim"
+   ],
+   "publishedAt": "2026-12-09T12:00:27Z",
+   "durationSeconds": 29,
+   "isShort": true,
+   "viewCount": 1316,
+   "likeCount": 41,
+   "url": "https://www.youtube.com/shorts/IOfgWftYsLc",
+   "topic": "AI Agents & Digital Workers",
+   "related": [
+    "RAG, Memory & Knowledge"
+   ],
+   "style": "Explainer",
+   "concepts": [
+    "Agents"
+   ],
+   "scannedAt": "2026-12-10T02:43:59.964Z"
   }
  ],
- "lastScanAt": "2026-12-09T02:44:05.301Z",
- "lastPublishedAt": "2026-12-08T13:00:24Z"
+ "lastScanAt": "2026-12-10T02:43:59.964Z",
+ "lastPublishedAt": "2026-12-09T13:18:46Z"
 }

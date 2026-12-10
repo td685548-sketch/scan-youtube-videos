@@ -734,7 +734,8 @@
   "nPVx2GXAG4Y",
   "TmtNq5pELvk",
   "ueLPr_YjAnY",
-  "jWO6xPTQ2ac"
+  "jWO6xPTQ2ac",
+  "_S9hfFa-REU"
  ],
  "videos": [
   {
@@ -13729,8 +13730,29 @@
    "style": "General / Commentary",
    "concepts": [],
    "scannedAt": "2026-12-09T02:44:05.301Z"
+  },
+  {
+   "id": "_S9hfFa-REU",
+   "title": "Quantum deadlines move up, and AI targets government agencies",
+   "description": "Visit Security Intelligence podcast page to get more security content → https://ibm.biz/~GXzfIqeHR If your post-quantum migration plan targets 2030, it may be time to move the date up. This week on Security Intelligence, Dave McGinnis and Jeff Crume join host Patrick Austin to break down three cyber",
+   "tags": [
+    "IBM"
+   ],
+   "publishedAt": "2026-12-09T09:30:15Z",
+   "durationSeconds": 2796,
+   "isShort": false,
+   "viewCount": 9550,
+   "likeCount": 124,
+   "url": "https://www.youtube.com/watch?v=_S9hfFa-REU",
+   "topic": "AI Risks & Safety",
+   "related": [
+    "AI News & Models"
+   ],
+   "style": "News / Breakdown",
+   "concepts": [],
+   "scannedAt": "2026-12-10T02:43:59.964Z"
   }
  ],
- "lastScanAt": "2026-12-09T02:44:05.301Z",
- "lastPublishedAt": "2026-12-08T12:00:13Z"
+ "lastScanAt": "2026-12-10T02:43:59.964Z",
+ "lastPublishedAt": "2026-12-09T09:30:15Z"
 }

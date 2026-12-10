@@ -178,7 +178,8 @@
   "Me_NU5PI8Vk",
   "_uakNjlJ718",
   "jB7dhzsucMs",
-  "ICptdNWO4S0"
+  "ICptdNWO4S0",
+  "UiZvk0CbId4"
  ],
  "videos": [
   {
@@ -2559,8 +2560,34 @@
    "style": "News / Breakdown",
    "concepts": [],
    "scannedAt": "2026-12-05T02:44:06.112Z"
+  },
+  {
+   "id": "UiZvk0CbId4",
+   "title": "Anthropic's mathematician is hiding his work from OpenAI...",
+   "description": "Paper gives your coding agent a design canvas built on real HTML and CSS. Try it: https://paper.design/?utm_source=youtube&utm_medium=sponsor&utm_campaign=fireship&utm_content=fireship-2 Anthropic mathematician Levent Alpoge says he and Claude just solved eight more famous math problems, including t",
+   "tags": [
+    "webdev",
+    "app development",
+    "lesson",
+    "tutorial"
+   ],
+   "publishedAt": "2026-12-09T22:22:11Z",
+   "durationSeconds": 304,
+   "isShort": false,
+   "viewCount": 251588,
+   "likeCount": 4859,
+   "url": "https://www.youtube.com/watch?v=UiZvk0CbId4",
+   "topic": "AI News & Models",
+   "related": [
+    "AI Coding & App Building"
+   ],
+   "style": "News / Breakdown",
+   "concepts": [
+    "Agents"
+   ],
+   "scannedAt": "2026-12-10T02:43:59.964Z"
   }
  ],
- "lastScanAt": "2026-12-09T02:44:05.301Z",
- "lastPublishedAt": "2026-12-07T20:21:17Z"
+ "lastScanAt": "2026-12-10T02:43:59.964Z",
+ "lastPublishedAt": "2026-12-09T22:22:11Z"
 }

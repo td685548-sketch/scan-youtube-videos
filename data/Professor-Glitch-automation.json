@@ -635,7 +635,9 @@
   "HdaLu39Emro",
   "tpmMQn1A9ZM",
   "es807R5Ssq8",
-  "gqMdqzn6K-k"
+  "gqMdqzn6K-k",
+  "jPwfsqzVZBk",
+  "CWMuz_tXYxI"
  ],
  "videos": [
   {
@@ -12604,8 +12606,50 @@
     "Automation"
    ],
    "scannedAt": "2026-12-09T02:44:05.301Z"
+  },
+  {
+   "id": "jPwfsqzVZBk",
+   "title": "5 Claude Code features most people miss: hooks, live skills, rewind, sandbox, folder rules",
+   "description": "Five Claude Code features from the official docs that most people scroll past. 1. Hooks. Rules that run every time Claude does something, like a backup, a check, or blocking emails without your approval. Claude can ignore a written instruction. It can't ignore a hook. 2. Skills with live data. A sma",
+   "tags": [],
+   "publishedAt": "2026-12-10T00:00:48Z",
+   "durationSeconds": 109,
+   "isShort": true,
+   "viewCount": 15,
+   "likeCount": 1,
+   "url": "https://www.youtube.com/shorts/jPwfsqzVZBk",
+   "topic": "AI Coding & App Building",
+   "related": [
+    "Automation & Workflows",
+    "AI Agents & Digital Workers"
+   ],
+   "style": "Listicle",
+   "concepts": [
+    "Agents",
+    "Automation"
+   ],
+   "scannedAt": "2026-12-10T02:43:59.964Z"
+  },
+  {
+   "id": "CWMuz_tXYxI",
+   "title": "How to stop AI slop and make AI write in your voice",
+   "description": "How to stop getting AI slop and make AI write in your voice. The generic output people complain about is default, untrained AI. The same model, trained once, writes like you. 1. Spend a couple of hours teaching it how you talk, what you do and what you don't. 2. Write your anti-slop rules. No em das",
+   "tags": [],
+   "publishedAt": "2026-12-09T15:00:32Z",
+   "durationSeconds": 121,
+   "isShort": true,
+   "viewCount": 24,
+   "likeCount": 0,
+   "url": "https://www.youtube.com/shorts/CWMuz_tXYxI",
+   "topic": "Learning AI & Career",
+   "related": [
+    "Business & Making Money"
+   ],
+   "style": "Step-by-step tutorial",
+   "concepts": [],
+   "scannedAt": "2026-12-10T02:43:59.964Z"
   }
  ],
- "lastScanAt": "2026-12-09T02:44:05.301Z",
- "lastPublishedAt": "2026-12-09T00:00:40Z"
+ "lastScanAt": "2026-12-10T02:43:59.964Z",
+ "lastPublishedAt": "2026-12-10T00:00:48Z"
 }
