@@ -1064,7 +1064,8 @@
   "fDeu6fJuZLI",
   "SVIewHl7lEc",
   "XK7IjeTLam8",
-  "IOfgWftYsLc"
+  "IOfgWftYsLc",
+  "ari5EAE1gMM"
  ],
  "videos": [
   {
@@ -12654,8 +12655,31 @@
     "Agents"
    ],
    "scannedAt": "2026-12-10T02:43:59.964Z"
+  },
+  {
+   "id": "ari5EAE1gMM",
+   "title": "Stop Agents From Guessing",
+   "description": "Why does your AI agent go off and edit files you never asked it to touch? Because agents are eager, give them a vague task and they fill every gap with a guess and start editing right away. They're great at making plans, they just can't read your mind, they don't know what you're really building or ",
+   "tags": [
+    "tech with tim"
+   ],
+   "publishedAt": "2026-12-10T12:00:03Z",
+   "durationSeconds": 31,
+   "isShort": true,
+   "viewCount": 2783,
+   "likeCount": 67,
+   "url": "https://www.youtube.com/shorts/ari5EAE1gMM",
+   "topic": "AI Coding & App Building",
+   "related": [
+    "AI Agents & Digital Workers"
+   ],
+   "style": "Explainer",
+   "concepts": [
+    "Agents"
+   ],
+   "scannedAt": "2026-12-11T02:44:07.537Z"
   }
  ],
- "lastScanAt": "2026-12-10T02:43:59.964Z",
- "lastPublishedAt": "2026-12-09T13:18:46Z"
+ "lastScanAt": "2026-12-11T02:44:07.537Z",
+ "lastPublishedAt": "2026-12-10T12:00:03Z"
 }

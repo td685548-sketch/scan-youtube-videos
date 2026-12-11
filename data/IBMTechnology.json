@@ -735,7 +735,9 @@
   "TmtNq5pELvk",
   "ueLPr_YjAnY",
   "jWO6xPTQ2ac",
-  "_S9hfFa-REU"
+  "_S9hfFa-REU",
+  "C2cUt8y7uo4",
+  "FjtrS3hzXh0"
  ],
  "videos": [
   {
@@ -13751,8 +13753,31 @@
    "style": "News / Breakdown",
    "concepts": [],
    "scannedAt": "2026-12-10T02:43:59.964Z"
+  },
+  {
+   "id": "FjtrS3hzXh0",
+   "title": "Why AI Agents Need Reliable Systems: Fault Tolerance & Recovery",
+   "description": "Learn more about What is AgentOps here → https://ibm.biz/~meTcFaOYo AI agents can understand the task perfectly and still fail when the systems around them break. Prachi Modi explains why reliable AI agents need fault tolerance, safe recovery, workload isolation, observability, and high availability",
+   "tags": [
+    "IBM"
+   ],
+   "publishedAt": "2026-12-10T12:00:00Z",
+   "durationSeconds": 337,
+   "isShort": false,
+   "viewCount": 11009,
+   "likeCount": 125,
+   "url": "https://www.youtube.com/watch?v=FjtrS3hzXh0",
+   "topic": "AI Agents & Digital Workers",
+   "related": [
+    "AI Risks & Safety"
+   ],
+   "style": "Explainer",
+   "concepts": [
+    "Agents"
+   ],
+   "scannedAt": "2026-12-11T02:44:07.537Z"
   }
  ],
- "lastScanAt": "2026-12-10T02:43:59.964Z",
- "lastPublishedAt": "2026-12-09T09:30:15Z"
+ "lastScanAt": "2026-12-11T02:44:07.537Z",
+ "lastPublishedAt": "2026-12-10T17:00:11Z"
 }

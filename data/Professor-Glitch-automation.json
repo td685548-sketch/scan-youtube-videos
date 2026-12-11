@@ -637,7 +637,8 @@
   "es807R5Ssq8",
   "gqMdqzn6K-k",
   "jPwfsqzVZBk",
-  "CWMuz_tXYxI"
+  "CWMuz_tXYxI",
+  "vqbyh0EI7ng"
  ],
  "videos": [
   {
@@ -12648,8 +12649,29 @@
    "style": "Step-by-step tutorial",
    "concepts": [],
    "scannedAt": "2026-12-10T02:43:59.964Z"
+  },
+  {
+   "id": "vqbyh0EI7ng",
+   "title": "Why you can't see AI use cases around you, and the roadmap that fixes it",
+   "description": "Why you don't see the AI use cases all around you. Most people use AI like a machine with one visible button. Ask, get an answer, walk away. Behind it are dozens of buttons, and the value is in combinations. Three give you a content engine. Four run your inbox. You can't imagine combinations of butt",
+   "tags": [],
+   "publishedAt": "2026-12-11T00:00:47Z",
+   "durationSeconds": 164,
+   "isShort": true,
+   "viewCount": 20,
+   "likeCount": 1,
+   "url": "https://www.youtube.com/shorts/vqbyh0EI7ng",
+   "topic": "Learning AI & Career",
+   "related": [
+    "Automation & Workflows"
+   ],
+   "style": "Roadmap / Learning guide",
+   "concepts": [
+    "Automation"
+   ],
+   "scannedAt": "2026-12-11T02:44:07.537Z"
   }
  ],
- "lastScanAt": "2026-12-10T02:43:59.964Z",
- "lastPublishedAt": "2026-12-10T00:00:48Z"
+ "lastScanAt": "2026-12-11T02:44:07.537Z",
+ "lastPublishedAt": "2026-12-11T00:00:47Z"
 }

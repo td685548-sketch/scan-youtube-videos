@@ -321,7 +321,8 @@
   "n9FXFyo-rbo",
   "3oPIWgAOX9I",
   "UzVM4soOzlQ",
-  "QKpUhGuxXsY"
+  "QKpUhGuxXsY",
+  "DuP99gX_INk"
  ],
  "videos": [
   {
@@ -9266,8 +9267,29 @@
     "Automation"
    ],
    "scannedAt": "2026-12-07T02:43:56.206Z"
+  },
+  {
+   "id": "DuP99gX_INk",
+   "title": "Learn 90% of Claude Video Editing in 30 Minutes",
+   "description": "Limited promo codes, free Claude skills and HappyWan workflows 👉 https://bit.ly/49TCH49 On December 23rd, I’m closing applications for my 1:1 mentorship to start & scale your AI agency to $10k/mo. Apply before then to save your spot: https://go.jmsolutionss.digital/257b8464 Get my free video editin",
+   "tags": [],
+   "publishedAt": "2026-12-10T18:27:39Z",
+   "durationSeconds": 1901,
+   "isShort": false,
+   "viewCount": 527,
+   "likeCount": 12,
+   "url": "https://www.youtube.com/watch?v=DuP99gX_INk",
+   "topic": "AI Coding & App Building",
+   "related": [
+    "Business & Making Money"
+   ],
+   "style": "Step-by-step tutorial",
+   "concepts": [
+    "Automation"
+   ],
+   "scannedAt": "2026-12-11T02:44:07.537Z"
   }
  ],
- "lastScanAt": "2026-12-10T02:43:59.964Z",
- "lastPublishedAt": "2026-12-06T19:15:56Z"
+ "lastScanAt": "2026-12-11T02:44:07.537Z",
+ "lastPublishedAt": "2026-12-10T18:27:39Z"
 }
